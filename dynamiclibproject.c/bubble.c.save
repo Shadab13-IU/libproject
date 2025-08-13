@@ -1,0 +1,8 @@
+void swap(int*a,int len){
+     int temp=*x;
+     *x=*y;
+     *y=temp;
+}
+void asec(int*a,int len){
+     int flag;
+     for(int  
